@@ -1,0 +1,15 @@
+Thread 1: counter = 2
+Thread 0: counter = 4
+Thread 2: counter = 6
+Thread 1: counter = 8
+Thread 0: counter = 10
+Thread 2: counter = 12
+Thread 1: counter = 14
+Thread 0: counter = 16
+Thread 2: counter = 18
+Thread 1: counter = 20
+Thread 0: counter = 22
+Thread 2: counter = 24
+Thread 1: counter = 26
+Thread 0: counter = 28
+Thread 2: counter = 30
