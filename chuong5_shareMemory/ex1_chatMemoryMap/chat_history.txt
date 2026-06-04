@@ -1,0 +1,2 @@
+[Client] hello
+[Server] xin chao toi la nguoi my
